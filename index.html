@@ -1,0 +1,1088 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080b12" id="themeMeta">
+
+    <meta name="description"
+        content="Logesh S - Frontend Developer and Graphic Designer Portfolio. Explore my skills, projects, education and creative work.">
+
+    <title>Logesh S | Portfolio</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND CANVAS -->
+    <canvas id="flow-bg"></canvas>
+    <canvas id="particles-bg"></canvas>
+
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar container">
+
+        <!-- HAMBURGER BUTTON -->
+        <button
+            class="menu-btn"
+            id="menuBtn"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="navLinks">
+
+            <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+
+        <!-- LOGO -->
+        <a href="#home" class="logo">
+            LOGESH<span class="logo-symbol">&lt;/&gt;</span>
+        </a>
+
+        <!-- DARK / LIGHT MODE SWITCH -->
+       <!-- CIRCULAR THEME TOGGLE -->
+<button
+    class="theme-toggle"
+    id="themeToggle"
+    type="button"
+    aria-label="Switch to light mode"
+    aria-pressed="false"
+    data-tooltip="Light Mode">
+
+    <span class="theme-orbit">
+
+        <i class="fas fa-moon theme-moon"></i>
+
+        <i class="fas fa-sun theme-sun"></i>
+
+    </span>
+
+</button>
+
+        <!-- NAVIGATION LINKS -->
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+            <li>
+                <a href="./Resume.jpg"
+                   class="download-cv"
+                   download="Logesh_S_Resume.jpg">
+
+                    <i class="fas fa-download"></i>
+                    Download CV
+
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+</header>
+
+
+    <main>
+
+        <!-- =================================
+             INTRO SCREEN
+        ================================== -->
+
+        <div id="intro-screen">
+
+            <div class="intro-content">
+
+                <div class="intro-line"></div>
+
+                <h1>
+                    LOGESH <span>S</span>
+                </h1>
+
+                <p id="intro-status">
+                    INITIALIZING PORTFOLIO...
+                </p>
+
+                <div class="intro-loader">
+                    <div id="intro-progress"></div>
+                </div>
+
+                <div class="intro-bottom">
+
+                    <span>WELCOME TO MY PORTFOLIO</span>
+
+                    <span id="intro-percent">0%</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+             HOME SECTION
+        ================================== -->
+
+       
+<section class="hero hero-premium" id="home">
+
+    <div class="hero-bg-text">CREATIVE</div>
+    <div class="hero-glow"></div>
+
+    <div class="container hero-content">
+
+        <div class="hero-text reveal">
+
+            <div class="hero-topline">
+                <span class="hero-dot"></span>
+                AVAILABLE FOR CREATIVE OPPORTUNITIES
+            </div>
+
+
+            <span class="tag">
+                WELCOME TO MY PORTFOLIO
+            </span>
+
+            <h1>
+                Turning Ideas Into
+                <span class="hero-highlight">Digital Experiences.</span>
+            </h1>
+
+            <h2 class="hero-name">
+                I'M <span>LOGESH S.</span>
+            </h2>
+
+            <p>
+                Web Developer | Graphic Designer | Frontend Developer
+                I enjoy creating modern digital experiences,
+                creative designs and responsive websites.
+            </p>
+
+            <div class="hero-specialties">
+                <span>Frontend Development</span>
+                <span>Graphic Design</span>
+                <span>Creative Design</span>
+            </div>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn btn-primary">
+                    View Projects
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+
+                <a href="./Resume.jpg"
+                   download="Logesh_S_Resume.jpg"
+                   class="btn resume-btn">
+
+                    <i class="fas fa-download"></i>
+                    Download Resume
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-creative-panel reveal">
+
+            <div class="panel-heading">
+                <span>MY CREATIVE SPACE</span>
+                <span class="panel-status">
+                    <span></span> ACTIVE
+                </span>
+            </div>
+
+            <div class="creative-title">
+                <span>DESIGNER</span>
+                <span class="creative-symbol">&</span>
+                <span>DEVELOPER</span>
+                
+            </div>
+
+             <div class="hero-right">
+        <img src="images/Profile (2).jpg"
+             alt="My Photo"
+             class="side-photo">
+    </div>
+
+
+            <div class="creative-line">
+                <span></span>
+            </div>
+
+            <p class="panel-description">
+                Creativity meets technology.
+                Building meaningful digital experiences
+                through design and development.
+                Transforming ideas into visually engaging digital experiences.
+                Exploring new technologies to bring innovative ideas to life.
+
+            </p>
+
+            <div class="process-grid">
+
+                <div class="process-item">
+                    <span class="process-number">01</span>
+                    <h3>DESIGN</h3>
+                    <p>Visual Concepts</p>
+                </div>
+
+                <div class="process-item">
+                    <span class="process-number">02</span>
+                    <h3>DEVELOP</h3>
+                    <p>Web Solutions</p>
+                </div>
+
+                <div class="process-item">
+                    <span class="process-number">03</span>
+                    <h3>CREATE</h3>
+                    <p>Digital Experiences</p>
+                </div>
+
+            </div>
+
+            <div class="panel-footer">
+                <span>CREATIVITY</span>
+                <span>•</span>
+                <span>INNOVATION</span>
+                <span>•</span>
+                <span>PASSION</span>
+            </div>
+
+        </div>
+
+        <div class="hero-bottom-info">
+            <span>PORTFOLIO — 2026</span>
+            <span>SCROLL TO EXPLORE <i class="fas fa-arrow-down"></i></span>
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- =================================
+             ABOUT SECTION
+        ================================== -->
+
+        <section id="about" class="about-section">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>GET TO KNOW ME</span>
+
+                    <h2>
+                        Professional Bio<span class="accent-dot">.</span>
+                    </h2>
+
+                </div>
+
+                <!-- ABOUT INTRO -->
+
+                <div class="about-intro reveal">
+
+                    <div class="about-intro-label">
+
+                        <i class="fas fa-user-astronaut"></i>
+
+                        <span>WHO I AM</span>
+
+                    </div>
+
+                    <h3>
+                        Hello, I'm <span>LOGESH S.</span>
+                    </h3>
+
+                    <p>
+                        A passionate Frontend Developer and Graphic Designer
+                        with a strong interest in web development, creative
+                        design, and modern digital experiences. I enjoy
+                        combining technology and creativity to build attractive,
+                        responsive, and user-friendly websites.
+                    </p>
+
+                    <p>
+                        I have gained knowledge of HTML, CSS, JavaScript,
+                        MongoDB, Adobe Photoshop, Canva, and Figma through
+                        my academic learning and projects. I am always
+                        interested in learning new technologies and improving
+                        my creative and technical skills.
+                    </p>
+
+                </div>
+
+                <!-- JOURNEY HEADING -->
+
+                <div class="journey-heading reveal">
+
+                    <span>MY BACKGROUND</span>
+
+                    <h2>Education & Journey</h2><span class="accent-dot">.</span>
+
+                </div>
+
+                <!-- TIMELINE -->
+
+                <div class="about-timeline">
+
+                    <!-- TIMELINE 01 -->
+
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-marker">
+
+                            <i class="fas fa-graduation-cap"></i>
+
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                2022 – 2026
+                            </span>
+
+                            <h3>
+                                B.E. Computer Science and Engineering
+                            </h3>
+
+                            <h4>
+                                Theni Kammavar Sangam College of Technology
+                            </h4>
+
+                            <p>
+                                Developed a strong foundation in computer
+                                science, programming, web technologies,
+                                and problem-solving.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- TIMELINE 02 -->
+
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-marker">
+
+                            <i class="fas fa-code"></i>
+
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                LEARNING JOURNEY
+                            </span>
+
+                            <h3>
+                                Web Development & Creative Design
+                            </h3>
+
+                            <h4>
+                                Technical Skills Development
+                            </h4>
+
+                            <p>
+                                Explored frontend development and graphic
+                                design using HTML, CSS, JavaScript, MongoDB,
+                                Photoshop, Canva, and Figma.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                
+<!-- TIMELINE - 03 -->
+
+<div class="timeline-item reveal">
+
+    <div class="timeline-marker">
+        <i class="fas fa-briefcase"></i>
+    </div>
+
+    <div class="timeline-content">
+
+        <span class="timeline-date">
+            INTERNSHIP EXPERIENCE
+        </span>
+
+        <h3>
+            MERN Stack Developer Intern
+        </h3>
+
+        <h4>
+            Appin Technology
+        </h4>
+
+        <p>
+            Gained practical knowledge in full-stack web development
+            using MongoDB, Express.js, React.js, and Node.js.
+            Improved my programming skills and understanding of
+            frontend and backend development through hands-on learning.
+        </p>
+
+    </div>
+
+</div>
+
+                    <!-- TIMELINE 04 -->
+
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-marker">
+
+                            <i class="fas fa-laptop-code"></i>
+
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                ACADEMIC PROJECT
+                            </span>
+
+                            <h3>
+                                Smart Placement and Internship Management
+                            </h3>
+
+                            <h4>
+                                Project Experience
+                            </h4>
+
+                            <p>
+                                Worked on an academic project focused on
+                                placement and internship management,
+                                strengthening my technical knowledge,
+                                creativity, and problem-solving skills.
+                            </p>
+
+                        </div>
+
+                        
+
+                    </div>
+
+                </div>
+
+                <!-- ABOUT HIGHLIGHTS -->
+
+                <div class="about-highlights reveal">
+
+                    <div class="highlight-item">
+
+                        <i class="fas fa-palette"></i>
+
+                        <div>
+
+                            <h4>Creative Tools</h4>
+
+                            <p>Photoshop, Canva, Figma</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="highlight-item">
+
+                        <i class="fas fa-globe"></i>
+
+                        <div>
+
+                            <h4>Languages</h4>
+
+                            <p>Tamil, English</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="highlight-item">
+
+                        <i class="fas fa-bullseye"></i>
+
+                        <div>
+
+                            <h4>Career Goal</h4>
+
+                            <p>Frontend Developer & Designer</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             SKILLS SECTION
+        ================================== -->
+
+
+<section id="skills" class="skills-section">
+
+    <div class="container">
+
+        <div class="section-title reveal">
+            <span>MY TOOLKIT</span>
+            <h2>
+                Skills & Technologies<span class="accent-dot">.</span>
+            </h2>
+        </div>
+
+        <div class="skills-grid reveal">
+
+            <div class="skill-box">
+                <i class="fab fa-html5 html-icon"></i>
+                <span>HTML</span>
+                <small>Web Structure</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fab fa-css3-alt css-icon"></i>
+                <span>CSS</span>
+                <small>Visual Styling</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fab fa-js js-icon"></i>
+                <span>JavaScript</span>
+                <small>Web Interactivity</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fas fa-database mongo-icon"></i>
+                <span>MongoDB</span>
+                <small>Database</small>
+            </div>
+            
+            <div class="skill-box">
+                <i class="fas fa-laptop-code frontend-icon"></i>
+                <span>Frontend</span>
+                <small>Interface Creation</small>
+            </div>
+            
+            <div class="skill-box">
+                <i class="fas fa-pen-nib graphic-icon"></i>
+                <span>Graphic Design</span>
+                <small>Visual Creativity</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fas fa-image photoshop-icon"></i>
+                <span>Photoshop</span>
+                <small>Image Editing</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fas fa-font typography-icon"></i>
+                <span>Typography</span>
+                <small>Font Styling</small>
+            </div>
+            
+            <div class="skill-box">
+                <i class="fas fa-palette canva-icon"></i>
+                <span>Canva</span>
+                <small>Creative Design</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fab fa-figma figma-icon"></i>
+                <span>Figma</span>
+                <small>UI / UX Design</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fas fa-file-excel office-icon"></i>
+                <span>MS Office</span>
+                <small>Office Tools</small>
+            </div>
+
+
+            <div class="skill-box">
+                <i class="fab fa-git-alt git-icon"></i>
+                <span>Git</span>
+                <small>Version Control</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fab fa-github github-icon"></i>
+                <span>GitHub</span>
+                <small>Code Hosting</small>
+            </div>
+
+            <div class="skill-box">
+                <i class="fas fa-code vscode-icon"></i>
+                <span>VS Code</span>
+                <small>Code Editor</small>
+            </div>
+
+        </div>
+
+        <div class="skills-footer reveal">
+            <span>ALWAYS LEARNING</span>
+            <div class="skills-footer-line"></div>
+            <span>ALWAYS CREATING</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- =================================
+             PROJECTS SECTION
+        ================================== -->
+
+        <section id="projects">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>MY RECENT WORK</span>
+
+                    <h2>My Projects</h2>
+
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- PROJECT 01 -->
+
+                    <div class="project-card reveal">
+
+                        <div class="project-image">
+
+                            <img
+                                src="images/Smart.png"
+                                alt="Smart Placement and Internship Management Project"
+                                loading="lazy">
+
+                            <span class="project-number">01</span>
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <span class="project-category">
+                                WEB DEVELOPMENT
+                            </span>
+
+                            <h3>
+                                Smart Placement and Internship Management
+                            </h3>
+
+                            <p>
+                                A smart platform designed to manage student
+                                placements, internship opportunities and
+                                recruitment activities.
+                            </p>
+
+                            <div class="project-tech">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>MongoDB</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PROJECT 02 -->
+
+                    <div class="project-card reveal">
+
+                        <div class="project-image">
+
+                            <img
+                                src="images/Plant.png"
+                                alt="Plant Species Classification Project"
+                                loading="lazy">
+
+                            <span class="project-number">02</span>
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <span class="project-category">
+                                IMAGE RECOGNITION
+                            </span>
+
+                            <h3>
+                                Image Recognition for Plant Species Classification
+                            </h3>
+
+                            <p>
+                                An image recognition system designed to identify
+                                and classify different plant species using
+                                image processing techniques.
+                            </p>
+
+                            <div class="project-tech">
+
+                                <span>Python</span>
+                                <span>Machine Learning</span>
+                                <span>Image Processing</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PROJECT 03 -->
+
+                    <div class="project-card reveal">
+
+                        <div class="project-image">
+
+                            <img
+                                src="images/Portfolio.png"
+                                alt="Personal Portfolio Website"
+                                loading="lazy">
+
+                            <span class="project-number">03</span>
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <span class="project-category">
+                                WEB DEVELOPMENT
+                            </span>
+
+                            <h3>
+                                Personal Portfolio Website
+                            </h3>
+
+                            <p>
+                                A personal portfolio website designed to showcase
+                                my skills, projects, education, and creative work
+                                through a modern, responsive, and user-friendly interface.
+                            </p>
+
+                            <div class="project-tech">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Responsive Design</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             EDUCATION SECTION
+        ================================== -->
+
+        <section id="education">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>MY QUALIFICATION</span>
+
+                    <h2>Education</h2>
+
+                </div>
+
+                <div class="education-wrapper">
+
+                    <!-- COLLEGE -->
+
+                    <div class="education-card reveal">
+
+                        <div class="education-top">
+
+                            <span class="tag">Graduate</span>
+
+                            <span class="education-status">
+                                Completed
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            B.E. Computer Science and Engineering
+                        </h3>
+
+                        <p class="college-name">
+
+                            <i class="fas fa-university"></i>
+
+                            Theni Kammavar Sangam College of Technology
+
+                        </p>
+
+                        <div class="education-divider"></div>
+
+                        <div class="education-details">
+
+                            <div class="education-item">
+
+                                <span>Qualification</span>
+
+                                <strong>Undergraduate Degree</strong>
+
+                            </div>
+
+                            <div class="education-item">
+
+                                <span>Department</span>
+
+                                <strong>Computer Science & Engineering</strong>
+
+                            </div>
+
+                            <div class="education-item">
+
+                                <span>Academic Year</span>
+
+                                <strong>2022 - 2026</strong>
+
+                            </div>
+
+                            <div class="education-item">
+
+                                <span>CGPA</span>
+
+                                <strong class="cgpa-value">7.86</strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- HSC -->
+
+                    <div class="education-card reveal">
+
+                        <div class="education-top">
+
+                            <span class="tag">HSC</span>
+
+                            <span class="education-status">
+                                Completed
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Higher Secondary Certificate (12th)
+                        </h3>
+
+                        <p class="college-name">
+
+                            <i class="fas fa-school"></i>
+
+                            Z K M Matriculation Higher Secondary School
+
+                        </p>
+
+                        <div class="education-divider"></div>
+
+                        <div class="education-details">
+
+                            <div class="education-item">
+
+                                <span>Qualification</span>
+
+                                <strong>Higher Secondary Education</strong>
+
+                            </div>
+
+                            <div class="education-item">
+
+                                <span>Group</span>
+
+                                <strong>Computer Science & Mathematics</strong>
+
+                            </div>
+
+                            <div class="education-item">
+
+                                <span>Academic Year</span>
+
+                                <strong>2021 - 2022</strong>
+
+                            </div>
+
+                            <div class="education-item">
+
+                                <span>Percentage</span>
+
+                                <strong class="cgpa-value">68.16</strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             CONTACT SECTION
+        ================================== -->
+
+        <section id="contact">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>LET'S CONNECT</span>
+
+                    <h2>Contact Me</h2>
+
+                </div>
+
+                <div class="contact-card reveal">
+
+                    <h2>Let's Work Together</h2>
+
+                    <p>
+                        Interested in working together?
+                        Feel free to contact me.
+                    </p>
+
+                    <a
+                        href="mailto:logesh4642@gmail.com"
+                        class="btn btn-primary email-btn">
+
+                        <i class="fas fa-envelope"></i>
+
+                        Send Email
+
+                    </a>
+
+                    <div class="socials">
+
+                        <!-- GITHUB -->
+
+                        <a
+                            href="https://github.com/Loges-0708"
+                            aria-label="GitHub"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fab fa-github"></i>
+
+                        </a>
+
+                        <!-- LINKEDIN -->
+
+                        <a
+                            href="https://www.linkedin.com/in/logesh-s-50bb2729b/"
+                            aria-label="LinkedIn"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fab fa-linkedin-in"></i>
+
+                        </a>
+
+                        <!-- WHATSAPP -->
+
+                        <a
+                            href="https://wa.me/918825637101"
+                            aria-label="WhatsApp"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fab fa-whatsapp"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FOOTER -->
+
+            <footer class="footer">
+
+                <p>
+                    © <span id="year"></span> Developed By Logesh S.
+                </p>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+    <!-- =================================
+         BACK TO HOME BUTTON
+    ================================== -->
+
+    <a
+        href="#home"
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to Home">
+
+        <i class="fas fa-arrow-up"></i>
+
+    </a>
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
